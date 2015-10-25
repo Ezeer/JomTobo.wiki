@@ -9,6 +9,11 @@ We have a temporary cheap chat ( public ) where we use to discuss , feel free to
 http://makeitezeeah.esy.es/jamtabachat/
 
 **FAQ** : 
++ :bomb: **Minimum system requirements ?**
+From what we know now from users : 
+ + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) , Asio compatible sound card
+ + Mac Osx : Not defined yet , Asio compatible sound card
+
 
 + :dollar: **How much it cost ?**
 It's free !

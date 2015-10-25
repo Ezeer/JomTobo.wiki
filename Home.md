@@ -10,6 +10,7 @@ FAQ :
 
 :dollar: **How much it cost ?**
 It's free !
+
 :package: **Where to download Jamtaba ?** 
 http://jamtaba-music-web-site.appspot.com/
 

@@ -10,5 +10,5 @@ Where to download Jamtaba ? -> http://jamtaba-music-web-site.appspot.com/
 
 Thanks and good jams !
 
-*Okay , just a useful link about the markup syntax we use here :* 
+*Okay , just a useful link about the markdown syntax we use here :* 
 https://guides.github.com/features/mastering-markdown/

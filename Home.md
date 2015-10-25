@@ -11,7 +11,7 @@ In Jamtaba you can choose between several rooms/homes to jam, so you are in a ta
 If you want to contribute , please join Elieser or me ( Ezee ) .
 You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
 
-We have a temporary cheap chat ( public ) where we use to discuss , feel free to join us at :
+We have a temporary chat where we use to discuss , feel free to join us at :
 http://makeitezeeah.esy.es/jamtabachat/
 
 Thanks and good jams !

@@ -14,7 +14,7 @@ You can also submit ideas or report issues here : https://github.com/elieserdeje
 We have a temporary cheap chat ( public ) where we use to discuss , feel free to join us at :
 http://makeitezeeah.esy.es/jamtabachat/
 
-**FAQ** : 
+##FAQ : 
 + :bomb: **Minimum system requirements ?**
 From what we know now from users : 
  + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) , Asio compatible sound card

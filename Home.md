@@ -14,6 +14,8 @@ You can also submit ideas or report issues here : https://github.com/elieserdeje
 We have a temporary cheap chat ( public ) where we use to discuss , feel free to join us at :
 http://makeitezeeah.esy.es/jamtabachat/
 
+Thanks and good jams !
+
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
 From what we know now from users : 
@@ -27,7 +29,7 @@ It's free !
 + :package: **Where to download Jamtaba ?** 
 http://jamtaba-music-web-site.appspot.com/
 
-Thanks and good jams !
+
 
 
 *Okay , just a useful link about the markdown syntax we use here :* 

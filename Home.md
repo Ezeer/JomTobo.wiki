@@ -1,11 +1,11 @@
 ![](http://jamtaba-music-web-site.appspot.com/img/jamtaba.png)
 # Welcome to the JamTaba wiki!
 
-##What means Jamtaba?
+##What means **JamTaba**?
 
-Jamtaba is a software developed in Brazil by Elieser A. de Jesus. The first Brazil inhabitants were Indians. In the language of the Indians the word oca means house, and the word taba means a group/bundle of houses.
+JamTaba development started in Brazil by Elieser A. de Jesus. The first Brazil inhabitants were Indians. In the language of some Indians the word **oca** means house, and the word **taba** means a group/bundle of houses.
 
-In Jamtaba you can choose between several rooms/homes to jam, so you are in a taba (group of houses/rooms) dedicated to jam sessions.
+In **JamTaba** you can choose between several rooms/homes to **jam**, so you are in a **taba** (group of houses/rooms) dedicated to **jam** sessions, you are in a **JamTaba**.
 
 ##How can i help ?
 If you want to contribute , please join Elieser or me ( Ezee ) .

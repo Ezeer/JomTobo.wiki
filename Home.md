@@ -3,4 +3,6 @@
 
 We are actually making the migration from Bitbucket , so we don't have time yet to work on the Wiki .
 If you want to contribute , please join Elieser or me ( Ezee ) .
+We have a temporary cheap chat ( public ) where we use to discuss , feel free to join us at :
+http://makeitezeeah.esy.es/phpfreechat/
 Thanks and good jams !

@@ -35,10 +35,11 @@ Thanks and good jams !
 
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
-From what we know now from users : 
- + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) , Asio compatible sound card
- + Mac Osx : Not defined yet , Asio compatible sound card
+(From what we know now from users ) : 
+ + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) ,(@) **Asio compatible sound card**
+ + Mac Osx : Not defined yet ,(@) **Asio compatible sound card**
 
+ (@)If your soundcard is not powered by an Asio Driver , don't worry ! Use [Asio4All](http://www.asio4all.com/) .
 
 + :dollar: **How much it cost ?**
 It's free !

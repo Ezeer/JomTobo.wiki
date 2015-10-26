@@ -10,7 +10,7 @@ the first Brazil inhabitants were Indians.
 
 In the language of some Indians the word **oca** means house, and the word **taba** means a group/bundle of houses.
 
-![Microhydro power plant in Taba](https://www.ashden.org/files/styles/full_width_cropped/public/images/Microhydro%20POwer%20Plant%20in%20Taba.JPG?itok=zmOOP3e6)
+![Indian Ocaras in Taba](https://orisval.files.wordpress.com/2012/11/ocaras-c3adndias.jpg)
 
 In **JamTaba** you can choose between several rooms/homes to **jam**,
 

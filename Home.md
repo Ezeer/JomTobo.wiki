@@ -24,15 +24,6 @@ and thus you entered in a ... ?
 
 As simple as that !
 
-##How can i help ?
-If you want to contribute , please join Elieser or me ( Ezee ) .
-You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
-
-We have a temporary chat where we use to discuss , feel free to join us at :
-http://makeitezeeah.esy.es/jamtabachat/
-
-Thanks and good jams !
-
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 
@@ -47,8 +38,18 @@ It's free !
 + :package: **Where to download Jamtaba ?** 
 http://jamtaba-music-web-site.appspot.com/
 
+##How can i help ?
+If you want to contribute , please join Elieser or me ( Ezee ) .
+You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
+
+We have a temporary chat where we use to discuss , feel free to join us at :
+http://makeitezeeah.esy.es/jamtabachat/
+
+Thanks and good jams !
 
 
+***
 
-*Okay , just a useful link about the markdown syntax we use here :* 
+
+ *Okay , just a useful link about the markdown syntax we use here :* 
 https://guides.github.com/features/mastering-markdown/

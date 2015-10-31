@@ -23,9 +23,12 @@ and thus you entered in a ... ?
 **JamTaba** !
 
 As simple as that !
+***
+##USER GUIDE :
+![](https://cloud.githubusercontent.com/assets/1283808/10865530/6a6c96c2-800e-11e5-8b02-f241209d8d02.png)
 
-##USER GUIDE :[[read me !|Jamtaba's user guide]]
-
+[[**** READ ME ! ****|Jamtaba's user guide]]    
+***
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 

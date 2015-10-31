@@ -3,9 +3,8 @@
 ***
 # Jamtaba2's user guide
 
-Welcome to Jamtaba .
-That user guide is meant to help you to configure Jamtaba and use it " as you want to " .
-
+Welcome to Jamtaba .  
+That user guide is meant to help you to configure Jamtaba and use it " as you want to " .  
 Jamtaba is highly configurable , so let's start by have a look to the different parts
 that you will be able to tweak .
 
@@ -26,8 +25,10 @@ TODO : Make a list of parts
 * PART 7
 
 * **PART 8 : Troubleshooting**
-Even if Jamtaba was very well coded ( ^^ ), it is possible that sometimes it crashes .
+
+Even if Jamtaba was very well coded ( ^^ ), it is possible that sometimes it crashes .   
 To be able to understand and fix the crash , we have made a tool to log the
-events that occured in a session .
+events that occured in a session .  
+*-logging.ini*  
 That tool is configurable by the way of a .ini file that you can manually edit .
-( Located in the default system's user local application data folder under Jamtaba2 . )
+( Located for windows in C:\Documents and Settings\****\Local Settings\Application Data\Jamtaba 2 . )

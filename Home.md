@@ -24,6 +24,8 @@ and thus you entered in a ... ?
 
 As simple as that !
 
+##USER GUIDE :[[read me !|Jamtaba's user guide]]
+
 ##FAQ : 
 + :bomb: **Minimum system requirements ?**
 (From what we know now from users ) : 

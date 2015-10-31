@@ -30,5 +30,6 @@ Even if Jamtaba was very well coded ( ^^ ), it is possible that sometimes it cra
 To be able to understand and fix the crash , we have made a tool to log the
 events that occured in a session .  
 *-logging.ini*  
-That tool is configurable by the way of a .ini file that you can manually edit .
+That tool is configurable by the way of a .ini file that you can manually edit .  
 ( Located for windows in C:\Documents and Settings\ **** \Local Settings\Application Data\Jamtaba 2 . )
+![Jamtaba user folder](https://cloud.githubusercontent.com/assets/1283808/10864582/bf38ca0c-7ff2-11e5-8b74-8ccec94c95c0.png)

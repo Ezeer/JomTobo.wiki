@@ -74,6 +74,5 @@ That kind of log would be very useful for our support team ( join us ! ^^ ) .
 Now you know the basics for debugging Jamtaba , you are an Advanced user !   
 CONGRATULATION !
 
+![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
 Jamtaba's Team
-:+1: 
-

@@ -31,4 +31,4 @@ To be able to understand and fix the crash , we have made a tool to log the
 events that occured in a session .  
 *-logging.ini*  
 That tool is configurable by the way of a .ini file that you can manually edit .
-( Located for windows in C:\Documents and Settings\****\Local Settings\Application Data\Jamtaba 2 . )
+( Located for windows in C:\Documents and Settings\ **** \Local Settings\Application Data\Jamtaba 2 . )

@@ -65,17 +65,16 @@ By default , the content of the file looks like this :
 ![default logging.ini](https://cloud.githubusercontent.com/assets/1283808/10865089/0fa5cf40-8001-11e5-92ed-edf1f9df2e64.png) 
 
 And the resulting log produced by Jamtaba looks like that : 
->default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  
+```
+default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  
 default.INFO:  "Starting Jamtaba 2.0.4 Standalone (i386) running on Windows XP (i386)"  
-default.WARNING:  QWaitCondition: Destroyed while threads are still waitingQWaitCondition::~QWaitCondition() qwaitcondition_win.cpp158
-
-( At the time when i write this file , there is not a safe quit message displayed when the application quits )
-
+```
 Now , let's tweak a little bit ...   
 We gonna set the jt.Audio=false to true .   
 This is the new output produced by Jamtaba :  
 
->default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  
+```
+default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  
 jt.Audio.INFO:  initializing portaudio...   
 jt.Audio.INFO:  Starting portaudio driver using ASIO4ALL v2  as device.    
 jt.Audio.INFO:  Starting portaudio driver using 512  as buffer size.    
@@ -91,8 +90,7 @@ jt.Audio.DEBUG:  Audio mixer destructor...  in AudioMixer.cpp 41
 jt.Audio.DEBUG:  Audio mixer destructor finished!  in AudioMixer.cpp 49    
 jt.Audio.DEBUG:  destructor PortAudioDriver  in PortAudioDriver.cpp 122     
 jt.Audio.DEBUG:  AudioDriver destructor.  in AudioDriver.cpp 66      
-default.WARNING:  QWaitCondition: Destroyed while threads are still waitingQWaitCondition::~QWaitCondition() qwaitcondition_win.cpp158
-
+```
 That kind of log would be very useful for our support team ( join us ! ^^ ) .   
 Now you know the basics for debugging Jamtaba , you are an Advanced user !   
 CONGRATULATION !

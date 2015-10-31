@@ -46,3 +46,24 @@ default.WARNING:  QWaitCondition: Destroyed while threads are still waitingQWait
 
 ( At the time when i write this file , there is not a safe quit message displayed when the application quits )
 
+Now , let's tweak a little bit ...   
+We gonna set the jt.Audio=false to true .   
+This is the new output produced by Jamtaba :  
+
+>default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  
+jt.Audio.INFO:  initializing portaudio...   
+jt.Audio.INFO:  Starting portaudio driver using ASIO4ALL v2  as device.    
+jt.Audio.INFO:  Starting portaudio driver using 512  as buffer size.    
+jt.Audio.DEBUG:  using __WIN32 scpecific stream infos for inputs  in PortAudioDriver.cpp 202    
+jt.Audio.DEBUG:  using __WIN32 scpecific stream infos for outputs  in PortAudioDriver.cpp 235    
+jt.Audio.INFO:  Trying initialize portaudio using inputParams and samplerate= 44100     
+jt.Audio.INFO:  portaudio driver started ok!      
+default.INFO:  "Starting Jamtaba 2.0.4 Standalone (i386) running on Windows XP (i386)"      
+jt.Audio.DEBUG:  releasing portaudio resources...  in PortAudioDriver.cpp 360     
+jt.Audio.DEBUG:  closing portaudio stream  in PortAudioDriver.cpp 348     
+jt.Audio.DEBUG:  portaudio terminated!  in PortAudioDriver.cpp 363      
+jt.Audio.DEBUG:  Audio mixer destructor...  in AudioMixer.cpp 41     
+jt.Audio.DEBUG:  Audio mixer destructor finished!  in AudioMixer.cpp 49    
+jt.Audio.DEBUG:  destructor PortAudioDriver  in PortAudioDriver.cpp 122     
+jt.Audio.DEBUG:  AudioDriver destructor.  in AudioDriver.cpp 66      
+default.WARNING:  QWaitCondition: Destroyed while threads are still waitingQWaitCondition::~QWaitCondition() qwaitcondition_win.cpp158

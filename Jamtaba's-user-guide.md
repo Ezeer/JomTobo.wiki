@@ -71,7 +71,7 @@ jt.Audio.DEBUG:  AudioDriver destructor.  in AudioDriver.cpp 66
 default.WARNING:  QWaitCondition: Destroyed while threads are still waitingQWaitCondition::~QWaitCondition() qwaitcondition_win.cpp158
 
 That kind of log would be very useful for our support team ( join us ! ^^ ) .   
-Now you know the basics for debugging Jamtaba , you are and Advanced user !   
+Now you know the basics for debugging Jamtaba , you are an Advanced user !   
 CONGRATULATION !
 
 Jamtaba's Team

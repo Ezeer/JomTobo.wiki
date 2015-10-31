@@ -25,7 +25,7 @@ TODO : Make a list of parts
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) PART 7
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) 
-PART 8 : TROUBLESHOOTING
+PART 8 : **TROUBLESHOOTING**
 
 Even if Jamtaba was very well coded ( ^^ ), it is possible that sometimes it crashes .   
 To be able to understand and fix the crash , we have made a tool to log the

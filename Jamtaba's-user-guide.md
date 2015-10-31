@@ -33,3 +33,6 @@ events that occured in a session .
 That tool is configurable by the way of a .ini file that you can manually edit .  
 ( Located for windows in C:\Documents and Settings\ **** \Local Settings\Application Data\Jamtaba 2 . )
 ![Jamtaba user folder](https://cloud.githubusercontent.com/assets/1283808/10864582/bf38ca0c-7ff2-11e5-8b74-8ccec94c95c0.png)
+
+By default , the content of the file looks like this : 
+![default logging.ini](https://cloud.githubusercontent.com/assets/1283808/10864608/e7cdd0c4-7ff3-11e5-9527-a14427b30f76.png)

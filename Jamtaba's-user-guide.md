@@ -28,7 +28,9 @@ TODO : Make a list of parts
 
 Even if Jamtaba was very well coded ( ^^ ), it is possible that sometimes it crashes .   
 To be able to understand and fix the crash , we have made a tool to log the
-events that occured in a session .  
+events that occured in a session .   
+If you get stuck , you will perhaps contact us , and our answer will be to ask you for the log .       
+So it is a good idea to learn how to use it right now !         
 *-logging.ini*  
 That tool is configurable by the way of a .ini file that you can manually edit .  
 ( Located for windows in C:\Documents and Settings\ **** \Local Settings\Application Data\Jamtaba 2 . )

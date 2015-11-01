@@ -52,7 +52,8 @@ We have a temporary chat where we use to discuss , feel free to join us at :
 http://makeitezeeah.esy.es/jamtabachat/
 
 Thanks and good jams !
-
+![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
+Jamtaba's Team
 
 ***
 

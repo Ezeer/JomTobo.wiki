@@ -1,6 +1,10 @@
 ![](http://jamtaba-music-web-site.appspot.com/img/jamtaba.png)
 # Welcome to the JamTaba wiki!
 
+
+***
+
+
 ##What means **JamTaba**?
 
 ####Quick history :####
@@ -43,6 +47,8 @@ It's free !
 
 + :package: **Where to download Jamtaba ?** 
 http://jamtaba-music-web-site.appspot.com/
+
+***
 
 ##How can i help ?
 If you want to contribute , please join Elieser or me ( Ezee ) .

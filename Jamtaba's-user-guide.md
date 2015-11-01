@@ -20,7 +20,7 @@ Jammin' in a ninjam room is a unique experience .
 It would be hard to explain it better than the author of this concept , so i invite you to read the page
 in the cockos web site that describe it pretty well :  http://www.cockos.com/ninjam/  
 But i can extract from this page the minimum required to prepare your brain : 
->...Since the inherent latency of the Internet prevents true realtime synchronization of the jam2, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
+>...Since the inherent latency of the Internet prevents true realtime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
 
 >Latency in NINJAM is measured in measures, and that's what makes it interesting.
 

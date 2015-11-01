@@ -13,10 +13,10 @@ that you will be able to configure or tweak .
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Choosing a room to jam**
 
 ***
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Jammin in a ninjam room**  
+- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Jammin' in a ninjam room**  
 *DEV note " Here we can explain the ninjam interval concept, it's not real time, etc." Elieser*
 
-Jammin in a ninjam room is a unique experience .  
+Jammin' in a ninjam room is a unique experience .  
 It would be hard to explain it better than the author of this concept , so i invite you to read the page
 in the cockos web site that describe it pretty well :  http://www.cockos.com/ninjam/  
 But i can extract from this page the minimum required to prepare your brain : 

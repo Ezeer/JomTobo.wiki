@@ -34,6 +34,7 @@ As simple as that !
 (From what we know now from users ) : 
  + Windows :  a Pentium 4 2.26 GHZ, windows xp sp3 , AGP VGA card ( for plugin version) , (@) **Asio compatible sound card**
  + Mac Osx : Mac OSX 10.7+ (64 bits and Cocoa)
+ + All systems : Internet Connection ( Fast if you can ... )
 
  (@)If your soundcard is not powered by an Asio Driver , don't worry ! Use [Asio4All](http://www.asio4all.com/) .
 

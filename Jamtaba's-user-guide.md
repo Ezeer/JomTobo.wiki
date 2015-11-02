@@ -21,7 +21,7 @@ In JamTaba you can choose between several rooms/homes to jam,
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872724/b4040904-80e6-11e5-936b-7528bb48ee41.jpg)
 
- So you can think that you are in a taba (group of houses/rooms) dedicated to jam sessions,
+So you can think that you are in a taba (group of houses/rooms) dedicated to jam sessions,
 
 And thus you entered in a ... ?
 

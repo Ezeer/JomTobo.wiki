@@ -26,7 +26,7 @@ Joining a Room is very easy. Just click the **ENTER** Button of the Room you wan
 
 Once you click the **ENTER** button Jamtaba will ask you to type a name or Alias for others to identify you while you play.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/10872876/1aa25226-80ea-11e5-9b6b-01b41c1366ac.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/10875660/e4a69c70-8113-11e5-9dc3-9d570b3dc8c2.jpg)
 
 Now you’re ready to play. The following image shows inside the JAM ROOM once you join. Jamtaba changes to the following screen. Here you can see the other players in detail.
 

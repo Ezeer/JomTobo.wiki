@@ -5,7 +5,7 @@
 
 Welcome to Jamtaba.
 
-JAMTABA is a software that allows anyone with a computer and an internet connection to be able to play music online in REAL TIME with other all around the world.
+JAMTABA is a software that allows anyone with a computer and an internet connection to be able to play music online with other all around the world.
 
 What does JamTaba mean?
 

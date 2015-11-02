@@ -17,7 +17,7 @@ that you will be able to configure or tweak .
 
 In this section you will learn what’s in the primary screen of Jamtaba. It’s important you know how each control is named so you can communicate with others in the same language. Green textbox mean you can click. Red textbox means you can drag.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/10872538/c0eb27f0-80e2-11e5-9e98-1e81b534dfb7.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/10875605/34dfff48-8113-11e5-8a6a-c58ee6a7481d.jpg)
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872873/13dbe72c-80ea-11e5-9eff-41eb5b78ea4e.jpg) 

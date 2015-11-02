@@ -20,7 +20,7 @@ This section describes the basic functions of the Main Page of Jamtaba. This scr
 - ![](https://cloud.githubusercontent.com/assets/15310433/10894731/1cf2cc90-818f-11e5-8711-b68185ca39e6.jpg)
 
 ***
-- ![](https://cloud.githubusercontent.com/assets/15310433/10872873/13dbe72c-80ea-11e5-9eff-41eb5b78ea4e.jpg) 
+- ![](https://cloud.githubusercontent.com/assets/15310433/10897617/b8fd8a3c-81a1-11e5-824c-40a9673c720e.jpg) 
 
 Joining a Public Server is very easy. Just click the ENTER button of the any Server you want to join in the Main Page. If you are not sure what kind of music is being played inside the Room then, before entering, press the LISTEN button to know if the jam suits your style and skill.
 

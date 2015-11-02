@@ -22,9 +22,9 @@ In this section you will learn what’s in the primary screen of Jamtaba. It’s
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872873/13dbe72c-80ea-11e5-9eff-41eb5b78ea4e.jpg) 
 
-In this section you will learn what’s in the primary screen of Jamtaba. It’s important you know how each control is named so you can comunicate with others in the same language. Green textbox mean you can click. Red textbox means you can drag.
+ Joining a Room is very easy. Just click the **ENTER** Button of the Room you want. If you don't know what's going on there, before entering, press **LISTEN** to know if the jam suits your style and skill
 
-Once you click the ENTER button Jamtaba will ask is to type a name for others to identify you while you play.
+Once you click the **ENTER** button Jamtaba will ask is to type a name for others to identify you while you play.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872876/1aa25226-80ea-11e5-9b6b-01b41c1366ac.jpg)
 

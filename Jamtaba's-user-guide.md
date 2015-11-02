@@ -93,8 +93,7 @@ That tool is configurable by the way of a .ini file that you can manually edit .
 
 By default , the content of the file looks like this :   
 
-![default logging.ini](https://cloud.githubusercontent.com/assets/1283808/10865089/0fa5cf40-8001-11e5-92ed-edf1f9df2e64.png) 
-
+![](https://cloud.githubusercontent.com/assets/1283808/10889729/ebb443c0-8193-11e5-9376-b15ebb58f9f0.png)
 And the resulting log produced by Jamtaba looks like that : 
 ```
 default.INFO:  Reading settings from  "C:/Documents and Settings/Salon/Local Settings/Application Data/Jamtaba 2/Jamtaba.json"  

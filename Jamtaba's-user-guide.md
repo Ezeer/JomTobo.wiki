@@ -3,8 +3,33 @@
 ***
 # Jamtaba2's user guide
 
-Welcome to Jamtaba .  
-That user guide is meant to help you to configure Jamtaba and use it " as you want to " .  
+Welcome to Jamtaba.
+
+JAMTABA is a software that allows anyone with a computer and an internet connection to be able to play music online in REAL TIME with other all around the world.
+
+What does JamTaba mean?
+
+Quick history :
+
+JamTaba development was started in Brazil by Elieser A. de Jesus and ... the first Brazil inhabitants were Indians.
+
+In the language of some Indians the word “oca” means house, and the word ”taba” means a group/bundle of houses.
+
+- ![](https://cloud.githubusercontent.com/assets/1283808/10865968/f6e9262e-801d-11e5-8347-f74f0a8d65df.png)
+
+In JamTaba you can choose between several rooms/homes to jam,
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10872724/b4040904-80e6-11e5-936b-7528bb48ee41.jpg)
+
+ So you can think that you are in a taba (group of houses/rooms) dedicated to jam sessions,
+
+And thus you entered in a ... ?
+
+JamTaba !
+
+As simple as that !
+
+This user guide is meant to help you to configure Jamtaba and use it " as you want to " .  
 Jamtaba is highly configurable , so let's start by having a look to the different parts
 that you will be able to configure or tweak .
 

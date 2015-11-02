@@ -22,9 +22,9 @@ This section describes the basic functions of the Main Page of Jamtaba. This scr
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872873/13dbe72c-80ea-11e5-9eff-41eb5b78ea4e.jpg) 
 
-Joining a Room is very easy. Just click the **ENTER** Button of the Room you want to join. If you're not sure what kind of music is being played inside, then before entering, press **LISTEN** to know if the jam suits your style and skill.
+ Joining a Public Server is very easy. Just click the ENTER button of the any Server you want to join in the Main Page. If you are not sure what kind of music is being played inside the Room then, before entering, press the LISTEN button to know if the jam suits your style and skill.
 
-Once you click the **ENTER** button Jamtaba will ask you to type a name or Alias for others to identify you while you play.
+Once you click the **ENTER** button Jamtaba will ask you to type a Name or Alias for others to identify you.  Choose one and click OK.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10875660/e4a69c70-8113-11e5-9dc3-9d570b3dc8c2.jpg)
 

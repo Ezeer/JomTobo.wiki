@@ -22,7 +22,7 @@ In this section you will learn what’s in the primary screen of Jamtaba. It’s
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872873/13dbe72c-80ea-11e5-9eff-41eb5b78ea4e.jpg) 
 
- Joining a Room is very easy. Just click the **ENTER** Button of the Room you want. If you don't know what's going on there, before entering, press **LISTEN** to know if the jam suits your style and skill
+Joining a Room is very easy. Just click the **ENTER** Button of the Room you want. If you don't know what's going on there, before entering, press **LISTEN** to know if the jam suits your style and skill
 
 Once you click the **ENTER** button Jamtaba will ask is to type a name for others to identify you while you play.
 

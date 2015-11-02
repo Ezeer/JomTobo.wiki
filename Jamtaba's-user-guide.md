@@ -22,7 +22,11 @@ This section describes the basic functions of the Main Page of Jamtaba. This scr
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10897617/b8fd8a3c-81a1-11e5-824c-40a9673c720e.jpg) 
 
-Joining a Public Server is very easy. Just click the ENTER button of the any Server you want to join in the Main Page. If you are not sure what kind of music is being played inside the Room then, before entering, press the LISTEN button to know if the jam suits your style and skill.
+What’s a Public Server?
+
+By now you should know that a SERVER is a room where musicians enter to play music. A PUBLIC SERVER is a room provided for free for anyone to join by Generous People. Public Servers are very few and are located all around the world. The most used are ninjamer.com and ninbot.com.
+
+Joining a Public Server is very easy. Just click the ENTER button of the Server you want to join in the Main Page. Each Server has a LISTEN and an ENTER button. If you’re not sure what kind of music is being played inside the Room then, before entering, press the LISTEN button to know if the jam suits your style and skill. You will be able to listen in real time.
 
 Once you click the **ENTER** button Jamtaba will ask you to type a Name or Alias for others to identify you.  Choose one and click OK.
 

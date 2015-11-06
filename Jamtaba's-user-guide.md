@@ -54,13 +54,15 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 Device: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL. is your souncard doesn’t have ASIO drivers.
 Inputs and outputs: This is where you tell Jamtaba which inputs and outputs you will be using. Jamtaba supports multichannel soun-cards, so it will use as many as you have. 
 
-Sample Rate: This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU..
-Buffer size: Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduces the latency of the system. You can tweak this parameter along with the sample Rate to achieve the best configuration possible for your system. Don’t de afraid to experiment!
+**Sample Rate**: This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU.
+
+**Buffer size**: Use the lowest value possible. If you hear dropouts and clicks, then try increasing one step at a time until the sound is clear. Smaller values use more CPU, but reduces the latency of the system. You can tweak this parameter along with the sample Rate to achieve the best configuration possible for your system. Don’t de afraid to experiment!
+
 Now it’s time to configure your MIDI devices. Connect all your equipment and turn them on. Next step is to select the MIDI tab in the preferences Menu. Jamtaba wil activate all the devices that appear in the list automatically, but you can uncheck anyone of them that you don’t want to use with Jamtaba.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000182/f1f3b73c-847e-11e5-8bd5-7249d0c56b22.jpg)
 
-This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the Main Page.
+This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the Control Section.
 
 ***
 

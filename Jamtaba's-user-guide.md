@@ -3,7 +3,7 @@
 ***
 # Jamtaba2's user guide
 
-Welcome to Jamtaba.
+Welcome to the Jamtaba Experience..
 
 JAMTABA is a software that allows anyone with a computer and an internet connection to be able to play music online with other all around the world.
 

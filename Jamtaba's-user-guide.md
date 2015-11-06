@@ -12,6 +12,18 @@ Jamtaba is highly configurable , so let's start by having a look to the differen
 that you will be able to configure or tweak .
 
 ***
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999648/f9169d3e-847b-11e5-8a99-e395b29264c9.jpg)
+
+ Jamtaba is currently available as Standalone and VST plugin for Windows (32/64 bits) and Mac OSX (64bits), so in order to install it, you must choose one.
+Download from www.Jamtaba.com the correct version for your system and run the installer in your system.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999743/830ddd7c-847c-11e5-81f2-cec30c7fa715.jpg)
+
+ Follow the instructions on the screen and provide the right path in order to install the software correctly.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999758/94a2e0dc-847c-11e5-8f9f-21331d51f0ee.jpg)
+
+***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
 

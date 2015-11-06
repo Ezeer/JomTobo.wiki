@@ -17,7 +17,7 @@ that you will be able to configure or tweak .
 
 This section describes the basic functions of the Main Page of Jamtaba. This screen appears after you launch the software. It is very important that you learn how each control is called, so you can communicate with others in the same language. In the image below, the green textbox means you can click a button only and Red textbox means you can drag a knob or fader with the mouse. Now Let’s take a look at The Main Page.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/10894731/1cf2cc90-818f-11e5-8711-b68185ca39e6.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999209/89b9a2e4-8479-11e5-84c4-161b8bafb3fb.jpg)
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10897617/b8fd8a3c-81a1-11e5-824c-40a9673c720e.jpg) 

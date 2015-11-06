@@ -65,6 +65,13 @@ Now it’s time to configure your MIDI devices. Connect all your equipment and t
 This concludes the configuration of Jamtaba. Now it’s time to learn what’s in the Control Section.
 
 ***
+- ![](https://cloud.githubusercontent.com/assets/15310433/11000407/5ba79ecc-8480-11e5-8449-a1cb081857c6.jpg)
+
+ In this section you will learn how to use all the powerful functions that Jamtaba has in order to expand your jaming experience. Here’s the complete description of the knobs, faders and buttons you’ll find while using the software. So let’s begin!
+
+- ![]()
+
+***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
 

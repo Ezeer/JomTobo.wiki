@@ -86,13 +86,13 @@ In this section you will learn how to use all the powerful functions that Jamtab
 This are all the tools Jamtaba has to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jaming experience. Don’t worry, controls are local.  Users can mix locally without affecting what others hear in the room.
 
 ***
-- ![](https://cloud.githubusercontent.com/assets/15310433/11005985/f990fa1a-849f-11e5-8d86-07f628252a98.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006582/3f27f4cc-84a3-11e5-9bbf-ccb0d5477478.jpg)
 
 In Jamtaba you can have up to TWO independent channels each of which can have TWO sub channels more. The two channels are sent to the jam room separate so others can adjust the mix in their local computers. 
 To add a second channel, just clock on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”.
 There’s an option for removing channels and sub channels too!
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11006108/aba97e3e-84a0-11e5-9a9c-f7027f81b2bf.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006595/4b5b85e2-84a3-11e5-92ff-b5352b0b5e6a.jpg)
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11005993/ffba8d98-849f-11e5-9863-fea8b384b8f2.jpg)
 

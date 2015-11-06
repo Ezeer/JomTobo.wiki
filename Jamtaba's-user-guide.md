@@ -31,8 +31,7 @@ In order for VST plugins to work in Jamtaba it’s important that the correct pa
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999810/de1024d2-847c-11e5-8831-fb52e59c5712.jpg)
 
-
-The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
+ The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000005/fe209152-847d-11e5-876e-7f5635445585.jpg)
 

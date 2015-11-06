@@ -52,7 +52,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000164/dfab9cf2-847e-11e5-8245-37dedcf86c25.jpg)
 
-Device: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL. is your souncard doesn’t have ASIO drivers.
+**Device**: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL. is your souncard doesn’t have ASIO drivers.
 Inputs and outputs: This is where you tell Jamtaba which inputs and outputs you will be using. Jamtaba supports multichannel soun-cards, so it will use as many as you have. 
 
 **Sample Rate**: This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU.
@@ -75,6 +75,20 @@ In this section you will learn how to use all the powerful functions that Jamtab
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000528/1899ad7c-8481-11e5-898d-992eb0f7ecbe.jpg)
 
 This are all the tools Jamtaba has to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jaming experience. Don’t worry, controls are local.  Users can mix locally without affecting what others hear in the room.
+
+***
+- ![](https://cloud.githubusercontent.com/assets/15310433/11005985/f990fa1a-849f-11e5-8d86-07f628252a98.jpg)
+
+In Jamtaba you can have up to TWO independent channels each of which can have TWO sub channels more. The two channels are sent to the jam room separate so others can adjust the mix in their local computers. 
+To add a second channel, just clock on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”.
+There’s an option for removing channels and sub channels too!
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11005993/ffba8d98-849f-11e5-9863-fea8b384b8f2.jpg)
+
+Jamtaba can save your jams for later use including all other participants. All the tracks are stored independently so you can have offline access to each track. for remixing purposes.
+The configuration of the multitrack recording option is explained next.
+
+First check the “Save multi tracks” box and select the correct path in the Recording Tab under the Preferences menu pressing the  browse button. and press OK at the bottom.
 
 ***
 

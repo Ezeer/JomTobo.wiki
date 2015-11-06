@@ -14,12 +14,12 @@ that you will be able to configure or tweak .
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999648/f9169d3e-847b-11e5-8a99-e395b29264c9.jpg)
 
- Jamtaba is currently available as Standalone and VST plugin for Windows (32/64 bits) and Mac OSX (64bits), so in order to install it, you must choose one.
+Jamtaba is currently available as Standalone and VST plugin for Windows (32/64 bits) and Mac OSX (64bits), so in order to install it, you must choose one.
 Download from www.Jamtaba.com the correct version for your system and run the installer in your system.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999743/830ddd7c-847c-11e5-81f2-cec30c7fa715.jpg)
 
- Follow the instructions on the screen and provide the right path in order to install the software correctly.
+Follow the instructions on the screen and provide the right path in order to install the software correctly.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999758/94a2e0dc-847c-11e5-8f9f-21331d51f0ee.jpg)
 
@@ -27,11 +27,11 @@ In order for VST plugins to work in Jamtaba it’s important that the correct pa
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999803/d2749568-847c-11e5-932c-c00f69a09743.jpg)
 
- Once the installation is complete, close the installer and run the software.
+Once the installation is complete, close the installer and run the software.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999810/de1024d2-847c-11e5-8831-fb52e59c5712.jpg)
 
-.
+
 The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000005/fe209152-847d-11e5-876e-7f5635445585.jpg)
@@ -68,7 +68,7 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000407/5ba79ecc-8480-11e5-8449-a1cb081857c6.jpg)
 
- In this section you will learn how to use all the powerful functions that Jamtaba has in order to expand your jaming experience. Here’s the complete description of the knobs, faders and buttons you’ll find while using the software. So let’s begin!
+In this section you will learn how to use all the powerful functions that Jamtaba has in order to expand your jaming experience. Here’s the complete description of the knobs, faders and buttons you’ll find while using the software. So let’s begin!
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000481/cf68f87e-8480-11e5-89ed-5b9a5073f1ed.jpg)
 

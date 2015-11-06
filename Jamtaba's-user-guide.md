@@ -21,7 +21,7 @@ In the image below, the green textbox means you can click a button only and Red 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999209/89b9a2e4-8479-11e5-84c4-161b8bafb3fb.jpg)
 
 ***
-- ![](https://cloud.githubusercontent.com/assets/15310433/10897617/b8fd8a3c-81a1-11e5-824c-40a9673c720e.jpg) 
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999487/fdd748e2-847a-11e5-8112-b7c32589fd1a.jpg) 
 
 What’s a Public Server?
 

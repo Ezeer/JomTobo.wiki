@@ -69,7 +69,7 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 
  In this section you will learn how to use all the powerful functions that Jamtaba has in order to expand your jaming experience. Here’s the complete description of the knobs, faders and buttons you’ll find while using the software. So let’s begin!
 
-- ![]()
+- ![](https://cloud.githubusercontent.com/assets/15310433/11000481/cf68f87e-8480-11e5-89ed-5b9a5073f1ed.jpg)
 
 ***
 

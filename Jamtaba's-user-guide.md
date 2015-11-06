@@ -94,6 +94,10 @@ First check the “Save multi tracks” box and select the correct path in the R
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006113/ba87c460-84a0-11e5-9218-644dc3229ae0.jpg)
 
+Now all your jams will be recorded automatically and stored in your local Hard Disk.
+If you need to use them you will need another program like Reaper that can read the file that Jamtaba has created. Jamtaba can not be used for offline remixing.
+Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
+
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)

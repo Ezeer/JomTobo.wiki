@@ -31,11 +31,12 @@ In order for VST plugins to work in Jamtaba it’s important that the correct pa
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999810/de1024d2-847c-11e5-8831-fb52e59c5712.jpg)
 
- The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
+.
+The first thing Jamtaba will do the first time is launched is scan for VST plugins in the folder you specified. If  you have many plugins this may take a while, but it is done only once.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000005/fe209152-847d-11e5-876e-7f5635445585.jpg)
 
- If you install more plugins you’ll need to add the path to the list using the (+) button and scan again pressing Refresh. To remove a path press the (-) button in the left of every folder.
+If you install more plugins you’ll need to add the path to the list using the (+) button and scan again pressing Refresh. To remove a path press the (-) button in the left of every folder.
 Use the Clear cache to delete all the plugins already detected. And if you have any non-working plugins, just add them to the Black list. Remove from black list is also allowed.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)

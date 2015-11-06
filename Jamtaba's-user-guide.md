@@ -23,6 +23,13 @@ Download from www.Jamtaba.com the correct version for your system and run the in
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999758/94a2e0dc-847c-11e5-8f9f-21331d51f0ee.jpg)
 
+In order for VST plugins to work in Jamtaba it’s important that the correct path is chosen here. This path will be used to install the VST Plugin version of Jamtaba too.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999803/d2749568-847c-11e5-932c-c00f69a09743.jpg)
+
+ Once the installation is complete, close the installer and run the software.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999810/de1024d2-847c-11e5-8831-fb52e59c5712.jpg)
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)

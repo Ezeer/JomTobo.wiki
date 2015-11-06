@@ -126,6 +126,18 @@ This will take to inside the room where you can start playing immediately.
 But before we explain what’s inside a Server, let’s check out another way to join a room. The PRIVATE SERVER.
 
 ***
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006686/db3560ac-84a3-11e5-871c-51bd36bf5718.jpg)
+
+A Private Server works the same way as a Public Server, but the difference is the URL is not Public, so it has to be entered by hand. First click the Ninjam Menu and then Private Server.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006700/f02eb9fe-84a3-11e5-9ecf-3534528b4429.jpg)
+
+Now type the URL of the server and the port of your private Server. Also if you need a password, you have to enter it here.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006709/00e9a5ba-84a4-11e5-83e8-f4315097554e.jpg)
+
+Once you click OK Jamtaba opens the Server Window and you’re ready to play. 
+Now it’s time to learn the basics in the Jam Room. Let’s have a quick look!
 
 ***
 

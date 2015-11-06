@@ -94,8 +94,6 @@ There’s an option for removing channels and sub channels too!
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006595/4b5b85e2-84a3-11e5-92ff-b5352b0b5e6a.jpg)
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11005993/ffba8d98-849f-11e5-9863-fea8b384b8f2.jpg)
-
 Jamtaba can save your jams for later use including all other participants. All the tracks are stored independently so you can have offline access to each track. for remixing purposes.
 The configuration of the multitrack recording option is explained next.
 

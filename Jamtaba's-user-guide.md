@@ -71,6 +71,8 @@ This concludes the configuration of Jamtaba. Now it’s time to learn what’s i
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000481/cf68f87e-8480-11e5-89ed-5b9a5073f1ed.jpg)
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11000528/1899ad7c-8481-11e5-898d-992eb0f7ecbe.jpg)
+
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)

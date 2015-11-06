@@ -92,6 +92,8 @@ In Jamtaba you can have up to TWO independent channels each of which can have TW
 To add a second channel, just clock on the wheel at the right side of the text box and select “Add Channel”. If you want to add sub channels, just click “Add sub channel”.
 There’s an option for removing channels and sub channels too!
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11006108/aba97e3e-84a0-11e5-9a9c-f7027f81b2bf.jpg)
+
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006595/4b5b85e2-84a3-11e5-92ff-b5352b0b5e6a.jpg)
 
 Jamtaba can save your jams for later use including all other participants. All the tracks are stored independently so you can have offline access to each track. for remixing purposes.

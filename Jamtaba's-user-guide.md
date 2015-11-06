@@ -42,6 +42,15 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)
 
 ***
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
+
+This section describes the basic functions of the Main Page of Jamtaba. This screen appears after you launch the software.  It is very important that you learn how each control is called, so you can communicate with others in the same language. 
+In the image below, the green textbox means you can click a button only and Red textbox means you can drag a knob or fader with the mouse. 
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/10999209/89b9a2e4-8479-11e5-84c4-161b8bafb3fb.jpg)
+
+***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000122/b64e6b5a-847e-11e5-9fdd-d694067e15b8.jpg)
 
 First go to the PREFERENCES Menu. It is located in the upper left corner below the Jamtaba Icon.
@@ -97,15 +106,6 @@ First check the “Save multi tracks” box and select the correct path in the R
 Now all your jams will be recorded automatically and stored in your local Hard Disk.
 If you need to use them you will need another program like Reaper that can read the file that Jamtaba has created. Jamtaba can not be used for offline remixing.
 Next we will explain how to enter a room and start to jam with other people. This is where the fun begins!
-
-***
-
-- ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
-
-This section describes the basic functions of the Main Page of Jamtaba. This screen appears after you launch the software.  It is very important that you learn how each control is called, so you can communicate with others in the same language. 
-In the image below, the green textbox means you can click a button only and Red textbox means you can drag a knob or fader with the mouse. 
-
-- ![](https://cloud.githubusercontent.com/assets/15310433/10999209/89b9a2e4-8479-11e5-84c4-161b8bafb3fb.jpg)
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999487/fdd748e2-847a-11e5-8112-b7c32589fd1a.jpg) 

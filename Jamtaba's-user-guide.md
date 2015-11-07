@@ -225,6 +225,10 @@ Here you will find more information about the ninjam community.
 
 
 ***
+- ![](https://cloud.githubusercontent.com/assets/15310433/11015384/ef19d88a-853b-11e5-8b06-97bc14d70140.jpg)
+
+**Changing the Chat Translation Language**:
+By default , Jamtaba will use your local settings for the language, but if you edit the “Jamtaba.json” file, give for exemple “fr” as parameter at this line : “translation”: “fr”, you will end up with the chat translated in french .
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) 
 **TROUBLESHOOTING**

@@ -181,7 +181,7 @@ The important thing to remember is that every player HAS to follow the metronome
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012241/42032888-84d0-11e5-926b-3563771afb34.jpg)
 
-Jamtaba comes with a very intuitive and useful Chat window. Primary it is used by the ones inside the Server to talk about anything related to the jam and for voting, but it can be used for anything you want. Some Servers allow guests (people listening to the jam via streaming, but not playing) to chat with the musicians during a Jam session. Here's, what it looks like.
+Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want. Some servers allow guests (peolpe listening to the jam via streaming, but not plaing) to chat with the musicians during a Jam session. The Translation language can be changed too (see the “Tweaks” Page). Here’s what it looks like.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
 

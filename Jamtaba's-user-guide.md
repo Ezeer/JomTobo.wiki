@@ -217,10 +217,7 @@ Here you will find more information about the ninjam community.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011806/bfb4fdca-84ca-11e5-8345-73e3100a45d0.jpg)
 
-This ends this manual. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
 
-Sincerely,
-THE JAMTABA TEAM
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) 
@@ -270,6 +267,10 @@ jt.Audio.DEBUG:  AudioDriver destructor.  in AudioDriver.cpp 66
 That kind of log would be very useful for our support team ( join us ! ^^ ) .   
 Now you know the basics for debugging Jamtaba , you are an Advanced user !   
 CONGRATULATION !
+
+This ends this manual. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
+
+Sincerely,
 
 ![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
 Jamtaba's Team

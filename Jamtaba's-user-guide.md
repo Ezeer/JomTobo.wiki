@@ -5,7 +5,7 @@
 
 Welcome to the Jamtaba Experience..
 
-JAMTABA is a software that allows anyone with a computer and an internet connection to be able to play music online with other all around the world.
+JAMTABA is a software that allows anyone with a computer and an internet connection to play music online with other all around the world.
 
 This user guide is meant to help you to configure Jamtaba and use it " as you want to " .  
 Jamtaba is highly configurable , so let's start by having a look to the different parts
@@ -45,7 +45,7 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
 
-This section describes the basic functions of the Main Page of Jamtaba. This screen appears after you launch the software.  It is very important that you learn how each control is called, so you can communicate with others in the same language. 
+This section describes the basic functions of the Main Page of Jamtaba. This screen appears when you launch the software.  It is very important that you learn how each control is called, so you can communicate with others in the same language. 
 In the image below, the green textbox means you can click a button only and Red textbox means you can drag a knob or fader with the mouse. 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999209/89b9a2e4-8479-11e5-84c4-161b8bafb3fb.jpg)

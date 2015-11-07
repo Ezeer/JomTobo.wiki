@@ -148,7 +148,19 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011919/e41dd938-84cb-11e5-8d2a-417df3c051fd.jpg)
 
+ Now let’s describe in detail each one of the pieces you will find in the Jam Room.
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012058/7d4574bc-84cd-11e5-84de-ff518867637b.jpg)
+
+The Metronome is the most important element of the whole Jamming Experience. Here’s the most common shape used as an example, but you can choose many others.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012069/9f59a4f6-84cd-11e5-8408-164d2b3ac588.jpg)
+
+But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
+
+- ![]()
+
+- ![]()
 ***
 
 ***

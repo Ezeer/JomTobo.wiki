@@ -181,6 +181,12 @@ The important thing to remember is that every player HAS to follow the metronome
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **VST plugin**
+
+Jamtaba can be used as a VST plugin. Just open your  D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version, the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t ope 32bit plugins and viceversa.
+But why use Jamtaba as VST plugin if I have the Standalone version?
+Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change that with Jamtaba. Just open the plugin inside Cubase, Reaper or Studio One and start Jamming!
+The VST version of Jamtaba has the same functionalities than the Standalone, so there’s no need for further explanation. 
+
 1. How use more channels in VST plugin. Multi channel routing in DAWs is trick for some users.
 
 ***

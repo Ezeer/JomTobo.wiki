@@ -173,11 +173,11 @@ The important thing to remember is that every player HAS to follow the metronome
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012084/d51fcc0a-84cd-11e5-8fec-160e704d2347.jpg)
 
 ***
-- ![]()
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012239/3d32ee6a-84d0-11e5-8051-2d89075b58b5.jpg)
 
 - ![]()
 
-- ![]()
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012241/42032888-84d0-11e5-926b-3563771afb34.jpg)
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **VST plugin**

@@ -63,7 +63,7 @@ Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIRE
 
 **Device**: This is your soundcard. Prefer ASIO drivers if possible. You can use ASIO4ALL if your souncard doesn’t have ASIO drivers.
 
-**Inputs and outputs**: This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soun-cards, so it will use as many as you have. 
+**Inputs and outputs**: This is where you select which inputs and outputs you will be using. Jamtaba supports multichannel soundcards, so it will use as many as you have if you select them. 
 
 **Sample Rate**: This depends on your hardware. Use at least 44100 HZ (CD quality). Your latency will be less with higher sample rates, but you will also need more CPU.
 

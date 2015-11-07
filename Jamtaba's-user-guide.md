@@ -148,47 +148,8 @@ Let’s start with an overview of what you’ll see once you join any server (Pu
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011919/e41dd938-84cb-11e5-8d2a-417df3c051fd.jpg)
 
-Now let’s describe in detail each one of the pieces you will find in the Jam Room.
-
-- ![](https://cloud.githubusercontent.com/assets/15310433/10872902/920d2e6c-80ea-11e5-8efb-0939eca6e73b.jpg)
-
 
 ***
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Jammin' in a ninjam room**  
-*DEV note " Here we can explain the ninjam interval concept, it's not real time, etc." Elieser*
-
-Jammin' in a ninjam room is a unique experience .  
-It would be hard to explain it better than the author of this concept , so i invite you to read the page
-in the cockos web site that describe it pretty well :  http://www.cockos.com/ninjam/  
-But i can extract from this page the minimum required to prepare your brain : 
->...Since the inherent latency of the Internet prevents true realtime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
-
->Latency in NINJAM is measured in measures, and that's what makes it interesting.
-
->The NINJAM client records and streams synchronized intervals of music between participants. Just as the interval finishes recording, it begins playing on everyone else's client. So when you play through an interval, you're playing along with the previous interval of everybody else, and they're playing along with your previous interval. If this sounds pretty bizarre, it sort of is, until you get used to it, then it becomes pretty natural. In many ways, it can be more forgiving than a normal jam, because mistakes propagate differently.
-
-
-***
-
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Adjusting your input level**
-
-***
-
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Don't worry, controls are local**
-   Explain the mix faders and pan are local, users can mix locally without affect the other
-
-***
-
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Chatting**
-      1. Some chat tips? 
-      2. Jamtaba can translate the chat messages, a cool feature!
-***
-
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Recording Multi-tracks**
-
-***
-
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **Create more channels and subchannels**
 
 ***
 

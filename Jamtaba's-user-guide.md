@@ -190,6 +190,22 @@ But i can extract from this page the minimum required to prepare your brain :
 
 ***
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11011710/d577e916-84c9-11e5-9323-4ea25f26692f.jpg)
+
+Here you will find more information about the ninjam community.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11011713/dd292576-84c9-11e5-83f1-7f739a7b4876.jpg)
+
+ Finally let’s adress the help menu. Here you will find useful information about other aspects of Jamtaba, such as history, who’s involved in the development, the Wiki page that has more updated information and an online version of this manual in case new improvements are included that can’t be explained here.  At the bottom of the menu there’s a link if you want to contribute with opinions and suggestions.
+
+
+
+This ends this manual. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
+
+Sincerely,
+THE JAMTABA TEAM
+***
+
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) 
 **TROUBLESHOOTING**
 

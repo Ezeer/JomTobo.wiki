@@ -141,7 +141,12 @@ Now it’s time to learn the basics in the Jam Room. Let’s have a quick look!
 
 ***
 
-Now you’re ready to play. The following image shows inside the JAM ROOM once you join. Jamtaba changes to the following screen. Here you can see the other players in detail.
+Now that you are familiarized with the overall structure of the software, here we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience. 
+Let’s start with an overview of what you’ll see once you join any server (Public or Private).
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11011919/e41dd938-84cb-11e5-8d2a-417df3c051fd.jpg)
+
+Now let’s describe in detail each one of the pieces you will find in the Jam Room.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10872902/920d2e6c-80ea-11e5-8efb-0939eca6e73b.jpg)
 

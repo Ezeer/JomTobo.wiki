@@ -180,7 +180,7 @@ The important thing to remember is that every player HAS to follow the metronome
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012241/42032888-84d0-11e5-926b-3563771afb34.jpg)
 ***
 
-- ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) **VST plugin**
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012312/efd50620-84d0-11e5-8e72-111c54ad82a6.jpg)
 
 Jamtaba can be used as a VST plugin. Just open your  D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version, the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t ope 32bit plugins and viceversa.
 But why use Jamtaba as VST plugin if I have the Standalone version?

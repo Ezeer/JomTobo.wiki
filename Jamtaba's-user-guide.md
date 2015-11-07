@@ -281,7 +281,6 @@ CONGRATULATION !
 This ends this manual. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
 
 Sincerely,
-Jon , 
-from the
+
 ![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)
 's Team

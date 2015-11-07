@@ -177,6 +177,20 @@ The important thing to remember is that every player HAS to follow the metronome
 1. How use more channels in VST plugin. Multi channel routing in DAWs is trick for some users.
 
 ***
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012170/32d257b8-84cf-11e5-99ea-f98d71d1285b.jpg)
+
+If you need more room in your screen for instruments, effects, etc and you think Jamtaba is taking too much space, then go to the View Mode Menu and select Mini View.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012180/737ee092-84cf-11e5-97d1-c535d9e4bdb1.jpg)
+
+This will shrink the Jamtaba Window to a minimum without loosing important information like the metronome or the Chat.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012185/8f57d418-84cf-11e5-9cf1-110c3dcfa295.jpg)
+
+
+
+
+***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011710/d577e916-84c9-11e5-9323-4ea25f26692f.jpg)
 

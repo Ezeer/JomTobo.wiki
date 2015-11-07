@@ -158,9 +158,17 @@ The Metronome is the most important element of the whole Jamming Experience. Her
 
 But before we continue it’s important for you to know how the jamming experience actually works, so you can understand what role the metronome plays and why it’s so critical.
 
-- ![]()
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012129/7bc7ce40-84ce-11e5-85d5-0cb0dcb7ad4c.jpg)
 
-- ![]()
+The best explanation of how this technology works is found in the ninjam website ( http://www.cockos.com/ninjam/ ). There we can read the following:
+“Since the inherent latency of the Internet prevents true re-altime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
+Latency in NINJAM is measured in measures, and that’s what makes it interesting.
+The NINJAM client records and streams synchronized intervals of music between participants. Just as the interval finishes recording, it begins playing on everyone else’s client. So when you play through an interval, you’re playing along with the previous interval of everybody else, and they’re playing along with your previous interval. 
+If this sounds pretty bizarre, it sort of is, until you get used to it, then it becomes pretty natural. In many ways, it can be more forgiving than a normal jam, because mistakes propagate differently.”
+Jammin’ in a ninjam room is a unique experience, but is non real time playing which makes it possible for anyone to join, independent of where you are located around the world (or the galaxy :D). It’s called INTERVALLIC jamming. 
+The important thing to remember is that every player HAS to follow the metronome in order to be in sync with the others.  Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
+
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012082/ce54aa26-84cd-11e5-8ad6-ccec524a0e82.jpg)
 ***
 
 ***

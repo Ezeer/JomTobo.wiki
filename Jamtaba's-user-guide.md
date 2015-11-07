@@ -122,17 +122,19 @@ Public Servers are provided for free for anyone to join by Generous People. They
 Joining a Public Server is very easy. Just click the **ENTER** button of the Server you want to join in the Main Page. Each Server has a LISTEN and an ENTER button.
 
 If you’re not sure what kind of music is being played inside the Room then, before entering, press the **LISTEN** button to know if the jam suits your style and skill. You will be able to listen in real time.
+
 Once you click the ENTER button Jamtaba will ask you to type a Name or Alias for others to identify you. Choose one and click OK.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10875660/e4a69c70-8113-11e5-9dc3-9d570b3dc8c2.jpg)
 
 This will take to inside the room where you can start playing immediately.
+
 But before we explain what’s inside a Server, let’s check out another way to join a room. The PRIVATE SERVER.
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006686/db3560ac-84a3-11e5-871c-51bd36bf5718.jpg)
 
-A Private Server works the same way as a Public Server, but the difference is the URL is not Public, so it has to be entered by hand. First click the Ninjam Menu and then Private Server.
+A Private Server works the same way as a Public Server, but the difference is the URL is not Public, so it has to be entered by hand. First click the Ninjam Menu and then **Private Server**.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006700/f02eb9fe-84a3-11e5-9ecf-3534528b4429.jpg)
 
@@ -140,19 +142,21 @@ Now type the URL of the server and the port of your private Server. Also if you 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006709/00e9a5ba-84a4-11e5-83e8-f4315097554e.jpg)
 
-Once you click OK Jamtaba opens the Server Window and you’re ready to play. 
+Once you click OK Jamtaba opens the Server Window and you’re ready to play.
+ 
 Now it’s time to learn the basics in the Jam Room. Let’s have a quick look!
 
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011979/ae6f56e4-84cc-11e5-8704-a3d532eae926.jpg)
 
-Now that you are familiarized with the overall structure of the software, here we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience. 
+Now that you are familiarized with the overall structure of the software, here we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience.
+ 
 Let’s start with an overview of what you’ll see once you join any server (Public or Private).
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11011919/e41dd938-84cb-11e5-8d2a-417df3c051fd.jpg)
 
- Now let’s describe in detail each one of the pieces you will find in the Jam Room.
+Now let’s describe in detail each one of the pieces you will find in the Jam Room.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012058/7d4574bc-84cd-11e5-84de-ff518867637b.jpg)
 
@@ -187,7 +191,9 @@ The important thing to remember is that every player HAS to follow the metronome
 - ![](https://cloud.githubusercontent.com/assets/15310433/11016005/97d864a8-8552-11e5-8692-7097e6c9be2a.jpg)
 
 This is an important topic to explain because tempo is one of the most critical elements when creating music, specially among a number of people, so BPM and BPI changes affect the whole mood of a jam and, on the other hand, can destroy the flow of ideas if chosen wrong. 
+
 For example in classical music, the tempo is conducted by the director using a baton. In popular music, the Bass, Drums or the guitar will lead the beat, but in a Ninjam Server it’s done be agreement. Someone proposes a BPI/BPM and the others have to vote yes/no/other. Some Servers use the majority (about 66%) of the vote for the change to be accepted. This is set by the Server Administrator and is under his/her control.
+
 The typical way to vote in the chat window is to use the following format : !vote BPI 32 or ! vote BPM 110. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type it in the chat. 
 
 ***
@@ -219,7 +225,9 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012312/efd50620-84d0-11e5-8e72-111c54ad82a6.jpg)
 
 Jamtaba can be used as a VST plugin. Just open your  D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version, the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t ope 32bit plugins and viceversa.
+
 But why use Jamtaba as VST plugin if I have the Standalone version?
+
 Most of the musicians that use the computer to work with audio (sound designers, studio engineers, etc.) already have their favorite D.A.W. running and probably there’s where most work is done, so there’s no need to change that with Jamtaba. Just open the plugin inside Cubase, Reaper or Studio One and start Jamming!
 The VST version of Jamtaba has the same functionality as the Standalone, except for the routing that is handled by the Host.
 
@@ -244,6 +252,7 @@ Here you will find more information about the ninjam community.
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015384/ef19d88a-853b-11e5-8b06-97bc14d70140.jpg)
 
 **Changing the Chat Translation Language**:
+
 By default , Jamtaba will use your local settings for the language, but if you edit the “Jamtaba.json” file, give for exemple “fr” as parameter at this line : “translation”: “fr”, you will end up with the chat translated in french .
 
 - ![](https://cloud.githubusercontent.com/assets/1283808/10866252/ba25f984-8026-11e5-86bb-a9a2b0205d2e.jpg) 

@@ -170,7 +170,7 @@ But before we continue it’s important for you to know how the jamming experien
 
 The best explanation of how this technology works is found in the ninjam website ( http://www.cockos.com/ninjam/ ). There we can read the following:
 
-“Since the inherent latency of the Internet prevents true re-altime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
+“Since the inherent latency of the Internet prevents true realtime synchronization of the jam, and playing with latency is weird (and often uncomfortable), NINJAM provides a solution by making latency (and the weirdness) much longer.
 
 Latency in NINJAM is measured in measures, and that’s what makes it interesting.
 
@@ -178,9 +178,9 @@ The NINJAM client records and streams synchronized intervals of music between pa
 
 If this sounds pretty bizarre, it sort of is, until you get used to it, then it becomes pretty natural. In many ways, it can be more forgiving than a normal jam, because mistakes propagate differently.”
 
-Jammin’ in a ninjam room is a unique experience, but is non real time playing which makes it possible for anyone to join, independent of where you are located around the world (or the galaxy :D). It’s called INTERVALLIC jamming.
+Jammin’ in a ninjam room is a unique experience, but is non real time playing which makes it possible for anyone to join, independent of where you are located around the world (or the galaxy :D). It’s called _Intervallic_ jamming.
 
-The important thing to remember is that every player HAS to follow the metronome in order to be in sync with the others.  Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
+The important thing to remember is that every player HAS to follow the metronome in order to be in sync with the others. Following the BPM (beats per minute) and BPI (beats per interval) are extremely important too for Ninjam to sound real. Keep this in mind as we walk you through the detailed explanation of the controls Jamtaba has.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015532/26e5b3c4-8541-11e5-9a12-2530f29adb84.jpg)
 
@@ -194,7 +194,7 @@ This is an important topic to explain because tempo is one of the most critical 
 
 For example in classical music, the tempo is conducted by the director using a baton. In popular music, the Bass, Drums or the guitar will lead the beat, but in a Ninjam Server it’s done be agreement. Someone proposes a BPI/BPM and the others have to vote yes/no/other. Some Servers use the majority (about 66%) of the vote for the change to be accepted. This is set by the Server Administrator and is under his/her control.
 
-The typical way to vote in the chat window is to use the following format : !vote BPI 32 or ! vote BPM 110. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type it in the chat. 
+The typical way to vote in the chat window is to use the following format : **!vote BPI 32** or **!vote BPM 110**. In Jamtaba when you use the BPI/ BPM box it sends the request to the room automatically, so you don’t need to type that in the chat. 
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012239/3d32ee6a-84d0-11e5-8051-2d89075b58b5.jpg)
@@ -205,7 +205,9 @@ The typical way to vote in the chat window is to use the following format : !vot
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012241/42032888-84d0-11e5-926b-3563771afb34.jpg)
 
-Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want. Some servers allow guests (peolpe listening to the jam via streaming, but not plaing) to chat with the musicians during a Jam session. The Translation language can be changed too (see the “Tweaks” Page). Here’s what it looks like.
+Jamtaba comes with a very intuitive and useful Chat interface. It is mostly used by users inside the Server to talk about the jam and for voting too, but it can be used for anything you want. Some servers allow guests (peolpe listening to the jam via streaming, but not plaing) to chat with the musicians during a Jam session.
+
+The Translation language can be changed too (see the “Tweaks” Page). Here’s what it looks like.
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
 

@@ -181,6 +181,8 @@ The important thing to remember is that every player HAS to follow the metronome
 
 Jamtaba comes with a very intuitive and useful Chat window. Primary it is used by the ones inside the Server to talk about anything related to the jam and for voting, but it can be used for anything you want. Some servers allow guests (peolpe listening to the jam via streaming, but not plaing) to chat with the musicians during a Jam session. Here's, what it looks like.
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11012585/c8b304f8-84d4-11e5-9a12-b91b67df5d91.jpg)
+
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012170/32d257b8-84cf-11e5-99ea-f98d71d1285b.jpg)
 

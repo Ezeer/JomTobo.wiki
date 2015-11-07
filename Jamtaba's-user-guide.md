@@ -141,6 +141,8 @@ Now it’s time to learn the basics in the Jam Room. Let’s have a quick look!
 
 ***
 
+- ![](https://cloud.githubusercontent.com/assets/15310433/11011979/ae6f56e4-84cc-11e5-8704-a3d532eae926.jpg)
+
 Now that you are familiarized with the overall structure of the software, here we will explain in detail everything that can be done with each control in the Server Room, so you can enhance your jamming experience. 
 Let’s start with an overview of what you’ll see once you join any server (Public or Private).
 

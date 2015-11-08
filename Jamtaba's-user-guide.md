@@ -184,7 +184,7 @@ The important thing to remember is that every player HAS to follow the metronome
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015532/26e5b3c4-8541-11e5-9a12-2530f29adb84.jpg)
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11015733/772758e0-8548-11e5-8fbe-f9bbee203f8e.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/11018551/682ae5ea-85ad-11e5-83b8-8bfd0d76dd1a.jpg)
 
 ***
 

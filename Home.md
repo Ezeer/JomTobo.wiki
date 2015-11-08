@@ -1,4 +1,5 @@
-![](http://jamtaba-music-web-site.appspot.com/img/jamtaba.png)
+![output_lvvgs1](https://cloud.githubusercontent.com/assets/1283808/11020386/d1d88080-861e-11e5-941e-1c6debe2fdb2.gif)
+
 # Welcome to the JamTaba wiki!
 
 

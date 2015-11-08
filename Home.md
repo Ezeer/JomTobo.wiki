@@ -1,4 +1,5 @@
-![output_lvvgs1](https://cloud.githubusercontent.com/assets/1283808/11020386/d1d88080-861e-11e5-941e-1c6debe2fdb2.gif)
+![output_xpo8v6](https://cloud.githubusercontent.com/assets/1283808/11020478/4ddda290-8620-11e5-8b6e-b77841268bb9.gif)
+
 
 # Welcome to the JamTaba wiki!
 

@@ -1,7 +1,9 @@
  
 
 ***
-# Jamtaba2's user guide
+- ![](https://cloud.githubusercontent.com/assets/1283808/11020478/4ddda290-8620-11e5-8b6e-b77841268bb9.gif)
+
+# User's Guide
 
 Welcome to the Jamtaba Experience..
 

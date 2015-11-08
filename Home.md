@@ -20,7 +20,7 @@ In the language of some Indians the word **oca** means house, and the word **tab
 
 In **JamTaba** you can choose between several rooms/homes to **jam**,
 
-![](http://jamtaba-music-web-site.appspot.com/img/Jamtaba_2.png)
+![](https://cloud.githubusercontent.com/assets/15310433/11022164/ae79dcac-8636-11e5-9c01-de7f8e8c9493.jpg)
 
 so you can think that you are in a **taba** (group of houses/rooms) dedicated to **jam** sessions, 
 

@@ -3,8 +3,6 @@
 ***
 - ![](https://cloud.githubusercontent.com/assets/1283808/11020478/4ddda290-8620-11e5-8b6e-b77841268bb9.gif)
 
-# User's Guide
-
 Welcome to the Jamtaba Experience..
 
 JAMTABA is a software that allows anyone with a computer and an internet connection to play music online with other all around the world.

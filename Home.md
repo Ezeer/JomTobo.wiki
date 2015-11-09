@@ -53,7 +53,7 @@ http://jamtaba-music-web-site.appspot.com/
 ***
 
 ##How can i help ?
-If you want to contribute , please join Elieser , Jonjamcam or me ( Ezee ) .
+If you want to contribute , please join Elieser , Jonjamcam or Ezee  .
 You can also submit ideas or report issues here : https://github.com/elieserdejesus/JamTaba/issues
 
 We have a temporary chat where we use to discuss , feel free to join us at :

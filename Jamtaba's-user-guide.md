@@ -309,9 +309,12 @@ That kind of log would be very useful for our support team ( join us ! ^^ ) .
 Now you know the basics for debugging Jamtaba , you are an Advanced user !   
 CONGRATULATION !
 
-This ends this manual. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
+This ends this user's guide. We hope you take advantage of the full power of Jamtaba and enjoy making music with people all around the globe.
 
 Sincerely,
 **The 
 ![output_j5j8ws](https://cloud.githubusercontent.com/assets/1283808/11020506/e6bec3e0-8620-11e5-981e-2080d4292be1.gif)
 Team**
+
+***
+A PDF copy of this manual can be downloaded from here : https://github.com/elieserdejesus/JamTaba/files/30803/jamtaba.user.s.guide.pdf

@@ -230,7 +230,7 @@ This will shrink the Jamtaba Window to a minimum without loosing important infor
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11021661/6160fbf2-8628-11e5-98c6-9efe5a8aab9c.jpg)
 
-Jamtaba can be used as a VST plugin. Just open your  D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version, the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t ope 32bit plugins and viceversa.
+Jamtaba can be used as a VST plugin. Just open your  D.A.W. and refresh the plugin list. There should be a new plugin called “Jamtaba 2”. If you installed the 32bit version, the the plugin will also be 32bit, but if you have the 64bit version of Jamtaba, the plugin will be 64 bit too.  Consider that at the moment Jamtaba can’t work as a wrapper, meaning the 64bit version can’t open 32bit plugins and viceversa.
 
 But why use Jamtaba as VST plugin if I have the Standalone version?
 

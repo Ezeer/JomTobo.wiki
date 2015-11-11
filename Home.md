@@ -48,7 +48,9 @@ As simple as that !
 It's free !
 
 + :package: **Where to download Jamtaba ?** 
-http://jamtaba-music-web-site.appspot.com/
+
+In our Git Release page : https://github.com/elieserdejesus/JamTaba/releases/tag/v2.0.5   
+or at the official web site : http://jamtaba-music-web-site.appspot.com/
 
 ***
 

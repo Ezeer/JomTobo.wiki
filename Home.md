@@ -54,7 +54,7 @@ It's free !
 
 + :apple: **A plugin for MAC users ?**
 Vst and Au are different techs , we can't work on that actually .
-Hopefully there is solutions that will allow you to use Jamtaba2 plugin version on mac : 
+Hopefully there is some solutions that will allow you to use Jamtaba2 plugin version on mac : 
 http://www.synthtopia.com/content/2012/12/28/free-app-lets-you-run-windows-vsts-in-your-mac-daw/   
 
 ***

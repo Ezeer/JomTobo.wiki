@@ -66,6 +66,9 @@ You can also submit ideas or report issues here : https://github.com/elieserdeje
 We have a temporary chat where we use to discuss , feel free to join us at :
 http://makeitezeeah.esy.es/jamtabachat/
 
+If you are a coder , feel free to look at our Doxygen doc : 
+http://makeitezeeah.esy.es/Jamtaba2/master/html/index.html
+
 Thanks and good jams ! 
   
 ![](https://cloud.githubusercontent.com/assets/1283808/10866255/c9875120-8026-11e5-8192-e91297f1de41.jpg)

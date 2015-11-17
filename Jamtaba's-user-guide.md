@@ -84,7 +84,7 @@ In this section you will learn how to use all the powerful functions that Jamtab
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11124419/aaca7110-8943-11e5-9373-f00d90dd7219.jpg)
 
-This are all the tools Jamtaba has to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jaming experience. Don’t worry, controls are local.  Users can mix locally without affecting what others hear in the room.
+This are all the tools Jamtaba has to shape your sound. You can add Compressors, gates, effects and anything you want as much as your system can  handle. Remember, the more plugins you use the more CPU and MEMORY you will need, so keep some resources free for the actual jaming experience.
 
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11006582/3f27f4cc-84a3-11e5-9bbf-ccb0d5477478.jpg)

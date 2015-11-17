@@ -317,4 +317,4 @@ Sincerely,
 Team**
 
 ***
-A PDF copy of this manual can be downloaded from here : https://github.com/elieserdejesus/JamTaba/files/33077/Jamtaba.User.s.Guide.pdf
+A PDF copy of this manual can be downloaded from here : https://github.com/elieserdejesus/JamTaba/files/36200/Jamtaba.User.s.Guide.pdf

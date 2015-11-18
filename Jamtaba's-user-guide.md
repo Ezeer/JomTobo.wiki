@@ -219,6 +219,19 @@ The Translation language can be changed too (see the “Tweaks” Page). Here’
 - ![](https://cloud.githubusercontent.com/assets/15310433/11015265/a9ce7d94-8536-11e5-9649-20b50b808c7b.jpg)
 
 ***
+- ![]()
+
+ Jamtaba has a special feature that helps you jam comfortably when a chord progression is being played in a room. 
+
+- ![]()
+
+If you type the chords separated by ‘|’  in the chat window or someone else writes them down, Jamtaba will recognize this syntax and display a dialog box asking if you want to use the progression. Just click the box to load it.
+
+- ![]()
+
+Transposing the whole progression is also possible. Just use the ‘#’ and ‘b’ buttons and press the chat icon to post for others to see or use in the chat.
+
+***
 - ![](https://cloud.githubusercontent.com/assets/15310433/11012170/32d257b8-84cf-11e5-99ea-f98d71d1285b.jpg)
 
 If you need more room in your screen for instruments, effects, etc and you think Jamtaba is taking too much space, then go to the View Mode Menu and select Mini View.

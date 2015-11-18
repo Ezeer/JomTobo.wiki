@@ -58,7 +58,7 @@ In the image below, the green text box means you can click a button only and Red
 
 First go to the PREFERENCES Menu. It is located in the upper left corner below the Jamtaba Icon.
 
-- ![](https://cloud.githubusercontent.com/assets/15310433/11000145/d6941b08-847e-11e5-9f5b-6c63fa2e42a6.jpg)
+- ![](https://cloud.githubusercontent.com/assets/15310433/11233200/ed9e9016-8d99-11e5-8858-e49a13cf6e57.jpg)
 
 Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the AUDIO option to continue (or press **F1** in standalone version).
 

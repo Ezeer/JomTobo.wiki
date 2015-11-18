@@ -42,7 +42,8 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)
 
- To access the VST menu you can use the **F3 ** key instead (standalone only).
+ To access the VST menu you can use the **F3** key instead (standalone only).
+
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)
@@ -59,7 +60,7 @@ First go to the PREFERENCES Menu. It is located in the upper left corner below t
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000145/d6941b08-847e-11e5-9f5b-6c63fa2e42a6.jpg)
 
-Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the AUDIO option to continue.
+Now Jamtaba needs to know what Audio Device to use. You can use any USB and FIREWIRE interface on the market or your computer’s built in soundcard. Select the AUDIO option to continue (or press **F1** in standalone version).
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000164/dfab9cf2-847e-11e5-8245-37dedcf86c25.jpg)
 

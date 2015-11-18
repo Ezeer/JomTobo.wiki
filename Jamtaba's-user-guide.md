@@ -42,7 +42,7 @@ Use the Clear cache to delete all the plugins already detected. And if you have 
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/11000062/51f889f6-847e-11e5-9703-4530438333c2.jpg)
 
-* To access the VST menu you can use the **F3 **key instead (standalone only).
+ To access the VST menu you can use the **F3 ** key instead (standalone only).
 ***
 
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999413/96daae36-847a-11e5-860d-a8e33f640093.jpg)

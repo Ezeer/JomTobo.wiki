@@ -14,7 +14,7 @@ that you will be able to configure or tweak .
 ***
 - ![](https://cloud.githubusercontent.com/assets/15310433/10999648/f9169d3e-847b-11e5-8a99-e395b29264c9.jpg)
 
-Jamtaba is currently available as Standalone for Windows (32/64 bits), VST plugin (Windows only) and Mac OSX (64bits only), so in order to install it, you must choose one.
+Jamtaba is currently available as Standalone for Windows (32/64 bits), VST plugin (Windows only) and Mac OSX 10.7+ (64bits only), so in order to install it, you must choose one.
 
 Download from www.Jamtaba.com the correct version for your system and run the installer in your system.
 

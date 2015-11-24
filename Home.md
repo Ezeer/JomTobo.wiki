@@ -6,3 +6,7 @@
 + **How can i change the css file of jomtobo ?**
   
 Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtobo.css**");
+
++ **Where can i access the tracks groups ?**  
+ + Configurator branch :  
+  In mainWindow.h :   QList<LocalTrackGroupView*> **controlSurfaceJTB;** 

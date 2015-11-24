@@ -10,3 +10,5 @@ Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtob
 + **Where can i access the tracks groups ?**  
  + Configurator branch :  
   In mainWindow.h :   QList<LocalTrackGroupView*> **controlSurfaceJTB;** 
+
+to be continued ...

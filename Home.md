@@ -3,6 +3,6 @@
 
 # FAQ for programmers : 
 
-+ *How can i change the css file of jomtobo ?*
++ **How can i change the css file of jomtobo ?**
   
 Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtobo.css**");

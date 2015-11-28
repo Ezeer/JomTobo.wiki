@@ -1,4 +1,5 @@
-#Choosing a jam room to play ...![](http://jamtaba-music-web-site.appspot.com/img/Jamtaba_2.png)
+#Choosing a jam room to play ...![]![capture-1](https://cloud.githubusercontent.com/assets/1283808/11452040/9b9a6d9c-95d9-11e5-8ceb-76eb8695bdd3.jpg)
+
 
 #Playing, mixing and chatting...![](http://jamtaba-music-web-site.appspot.com/img/Jamtaba_2_jamming.png)
 

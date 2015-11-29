@@ -1,5 +1,6 @@
 ![ezgif com-gif-maker](https://cloud.githubusercontent.com/assets/1283808/11353919/cd40bcce-9247-11e5-8231-ef90e588a477.gif)
 
+We have a temporary chat where we use to discuss , feel free to join us at : http://makeitezeeah.esy.es/jamtabachat/
 
 # FAQ for programmers : 
 

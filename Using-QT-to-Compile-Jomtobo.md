@@ -1,5 +1,3 @@
-____under construction_____
-
 1.- Go to http://www.qt.io/download-open-source/ and select "View All Downloads". Download Qt OffLine Installer for Windows. Serch for the "Qt 5.5.1 for Windows 32-bit (MinGW 4.9.2, 1.0 GB)" file.
 
 2.- Install clicking the MinGw option:
@@ -19,9 +17,17 @@ First create somewhere a folder named Jamtaba , then right click on it to see if
 
 -![](https://cloud.githubusercontent.com/assets/15310433/11534986/88150a56-98f0-11e5-8b37-bb4400ccc54d.jpg)
 
-Type Git clone https://github.com/Ezeer/JomTobo.git
+Type "Git clone https://github.com/Ezeer/JomTobo.git" and press enter:
 
 -![](https://cloud.githubusercontent.com/assets/15310433/11535214/a8d922c6-98f1-11e5-9601-9310c0fa4d86.jpg)
+
+Wait until it's finished.......
+
+5.- Now your Jomtobo folder should have many folders....something like this:
+
+-![](https://cloud.githubusercontent.com/assets/15310433/11454375/90620a1e-9608-11e5-822f-8d52b5534d77.jpg)
+
+Now right click on the "client" folder and select Git Bash again. In the console type "git branch"
 
 devnote (mwaah ah ah...) : NICE WORK JON !
 ^^ ( that msg will autodestruct etc ... lol 

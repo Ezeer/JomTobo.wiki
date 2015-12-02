@@ -1,9 +1,18 @@
 ____under construction_____
 
-1.- Go to http://www.qt.io/download-open-source/ and select "View All Downloads"
+1.- Go to http://www.qt.io/download-open-source/ and select "View All Downloads". Download Qt OffLine Installer for Windows. Serch for the "Qt 5.5.1 for Windows 32-bit (MinGW 4.9.2, 1.0 GB)" file.
 
-Download Qt OffLine Installer for Windows. Serch for the "Qt 5.5.1 for Windows 32-bit (MinGW 4.9.2, 1.0 GB)" file.
+2.- Install clicking the MinGw option:
 
-2.- Download VST SDK: http://www.steinberg.net/en/company/developers.html
+-![](https://cloud.githubusercontent.com/assets/1283808/11453696/23c29ec0-9615-11e5-8feb-1973ad0cf1eb.jpg)
 
-3 - Unpack the download VST SDK content inside a "VST_SDK" folder (you need create this folder) in Jamtaba source code path. After this you have something like that:
+-![](https://cloud.githubusercontent.com/assets/1283808/11453700/53af0196-9615-11e5-93c8-395700a0eb93.jpg)
+
+First create somewhere a folder named Jamtaba , then right click on it to see if GIT is installed by QT : 
+( if not , must be downloaded too here : https://git-for-windows.github.io/ )
+
+-![](https://cloud.githubusercontent.com/assets/1283808/11453746/9ae27690-9617-11e5-908b-a37e5b189e10.jpg)
+
+3.- Download VST SDK: http://www.steinberg.net/en/company/developers.html
+
+4.- Unpack the download VST SDK content inside a "VST_SDK" folder (you need create this folder) in Jamtaba source code path. After this you have something like that:

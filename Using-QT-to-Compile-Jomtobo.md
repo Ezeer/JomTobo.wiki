@@ -17,4 +17,4 @@ First create somewhere a folder named Jamtaba , then right click on it to see if
 
 4.- you will enter a clone command in the console that will open. You need to copy the url of the repo :
 
--![](https://cloud.githubusercontent.com/assets/1283808/11453784/0ae686f6-9619-11e5-9488-a6f090b06913.jpg)
+-![](https://cloud.githubusercontent.com/assets/15310433/11534986/88150a56-98f0-11e5-8b37-bb4400ccc54d.jpg)

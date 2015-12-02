@@ -22,3 +22,6 @@ First create somewhere a folder named Jamtaba , then right click on it to see if
 Type Git clone https://github.com/Ezeer/JomTobo.git
 
 -![](https://cloud.githubusercontent.com/assets/15310433/11535214/a8d922c6-98f1-11e5-9601-9310c0fa4d86.jpg)
+
+devnote (mwaah ah ah...) : NICE WORK JON !
+^^ ( that msg will autodestruct etc ... lol 

@@ -13,6 +13,8 @@ First create somewhere a folder named Jamtaba , then right click on it to see if
 
 -![](https://cloud.githubusercontent.com/assets/1283808/11453746/9ae27690-9617-11e5-908b-a37e5b189e10.jpg)
 
-3.- Download VST SDK: http://www.steinberg.net/en/company/developers.html
+3.- Download VST SDK: http://www.steinberg.net/en/company/developers.html. Unpack the download VST SDK content inside a "VST_SDK" folder (you need create this folder) in Jamtaba source code path.
 
-4.- Unpack the download VST SDK content inside a "VST_SDK" folder (you need create this folder) in Jamtaba source code path. After this you have something like that:
+4.- you will enter a clone command in the console that will open. You need to copy the url of the repo :
+
+-![](https://cloud.githubusercontent.com/assets/1283808/11453784/0ae686f6-9619-11e5-9488-a6f090b06913.jpg)

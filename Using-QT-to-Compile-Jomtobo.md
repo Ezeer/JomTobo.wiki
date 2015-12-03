@@ -21,7 +21,7 @@ Type "Git clone https://github.com/Ezeer/JomTobo.git" and press enter:
 
 -![](https://cloud.githubusercontent.com/assets/15310433/11535214/a8d922c6-98f1-11e5-9601-9310c0fa4d86.jpg)
 
-Wait until it's finished.......
+Wait until it's finished....... <<<< hi hi hi ! ^^
 
 5.- Now your Jomtobo folder should have many folders....something like this:
 

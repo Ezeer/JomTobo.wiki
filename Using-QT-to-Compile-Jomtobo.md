@@ -29,5 +29,3 @@ Wait until it's finished....... <<<< hi hi hi ! ^^
 
 Now right click on the "client" folder and select Git Bash again. In the console type "git branch"
 
-devnote (mwaah ah ah...) : NICE WORK JON !
-^^ ( that msg will autodestruct etc ... lol 

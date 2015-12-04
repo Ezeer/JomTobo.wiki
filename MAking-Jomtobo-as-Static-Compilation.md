@@ -11,11 +11,19 @@ http://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.2.3-x64.exe
 http://strawberryperl.com/download/5.22.0.1/strawberry-perl-5.22.0.1-64bit.msi
 
 note: For x86 look for the correct phyton, pearl and ruby releases.
+.
 
 2.- install QT first, them the rest.
+.
 
 3.- Go to C:\Qt\Qt5.5.1\5.5\Src\qtbase\mkspecs\win32-g++ and edit the **qmake.conf** file:
 
 look the "QMAKE_LFLAGS = " and add "-static -static-libgcc". It should read something like this:
+.
 
 **QMAKE_LFLAGS            = -static -static-libgcc**
+.
+
+4.- Rum the QT CMD in the start menu:
+
+

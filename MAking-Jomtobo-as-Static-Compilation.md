@@ -36,4 +36,13 @@ type **set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windo
 
 Be careful to set your own paths. The ones above may be different. 
 
+6.- Next type **configure -static -release -opengl desktop -opensource** and wait until the process finishes....
+
+7.- Next type **mingw32-make sub-src** and wait. It can take from 30 minutes to hours to finish!
+
+8.-
+
+
+
+
 

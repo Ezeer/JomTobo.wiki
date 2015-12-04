@@ -1,5 +1,7 @@
 Static in QT 5.5.1:
 
+This is a transcript of the following video tutorial: https://www.youtube.com/watch?v=Oyb20BAgx0U
+
 1.- Download:
 
 http://qt.mirror.constant.com/archive/qt/5.5/5.5.1/qt-opensource-windows-x86-mingw492-5.5.1.exe

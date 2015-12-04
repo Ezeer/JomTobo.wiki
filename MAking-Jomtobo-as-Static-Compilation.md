@@ -44,6 +44,14 @@ Be careful to set your own paths. The ones above may be different.
 
 8.- Run QT and go to the **tools-> Options** menu. In the QT versions tab, select Add and select the file qmake.exe from this directory **C:\Qt\Qt5.5.1\5.5\Src\qtbase\bin**
 
+9.- Now go to the **Kits tab** and select **ADD**. Change the following settings:
+
+a) Name      : QT5.
+b) Device    : Local PC (default)
+c) Compiler  : Mingw 4.9.2 32bit
+d) Debugger  : GNU gdb 7.8
+e) Qt version: Qt 5.5.1 (Src)
+
 
 
 

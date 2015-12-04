@@ -28,3 +28,12 @@ look the "QMAKE_LFLAGS = " and add "-static -static-libgcc". It should read some
 
 -![](https://cloud.githubusercontent.com/assets/15310433/11589175/109ae588-9a65-11e5-874a-8492881742cb.jpg)
 
+5.- Set paths:
+
+Once in the CMD console go to the **src\qbase** directory (type **cd src\qbase** to get there )
+
+type **set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl**
+
+Be careful to set your own paths. The ones above may be different. 
+
+

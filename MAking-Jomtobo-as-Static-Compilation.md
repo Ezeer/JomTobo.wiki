@@ -32,7 +32,7 @@ look the "QMAKE_LFLAGS = " and add "-static -static-libgcc". It should read some
 
 5.- Set paths:
 
-Once in the CMD console go to the **src\qbase** directory (type **cd src\qbase** to get there )
+Once in the CMD console go to the **src\qtbase** directory (type **cd src\qtbase** to get there )
 
 type **set Path=C:\Qt\Qt5.5.1\Tools\mingw492_32\bin;C:\Windows\System32;C:\Windows;C:\Python34;C:\Ruby22-x64;C:\Strawberry\perl**
 

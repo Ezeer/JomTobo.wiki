@@ -26,4 +26,5 @@ look the "QMAKE_LFLAGS = " and add "-static -static-libgcc". It should read some
 
 4.- Rum the QT CMD in the start menu:
 
+-![](https://cloud.githubusercontent.com/assets/15310433/11589175/109ae588-9a65-11e5-874a-8492881742cb.jpg)
 

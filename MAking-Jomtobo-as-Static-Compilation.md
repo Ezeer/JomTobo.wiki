@@ -42,7 +42,7 @@ Be careful to set your own paths. The ones above may be different.
 
 7.- Next type **mingw32-make sub-src** and wait. It can take from 30 minutes to hours to finish!
 
-8.-
+8.- Run QT and go to the **tools-> Options** menu. In the QT versions tab, select Add and select the file qmake.exe from this directory **C:\Qt\Qt5.5.1\5.5\Src\qtbase\bin**
 
 
 

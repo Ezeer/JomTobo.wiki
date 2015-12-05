@@ -15,3 +15,6 @@ Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtob
   In mainWindow.h :   QList<LocalTrackGroupView*> **controlSurfaceJTB;** 
 
 to be continued ...
+
+Midi link for programmers  : 
+https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers.html

@@ -16,6 +16,6 @@ Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtob
 
 to be continued ...
 
-Git cheats : https://gist.github.com/hofmannsven/6814451
+Git cheats : https://gist.github.com/hofmannsven/6814451  
 Midi link for programmers  : 
 https://www.cs.cmu.edu/~music/cmsip/readings/MIDI%20tutorial%20for%20programmers.html

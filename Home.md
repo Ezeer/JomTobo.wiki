@@ -14,6 +14,9 @@ Change this parameter in main.cpp : mainController.configureStyleSheet("**jomtob
  + Configurator branch :  
   In mainWindow.h :   QList<LocalTrackGroupView*> **controlSurfaceJTB;** 
 
++ **What midi implementation do you follow ?**
+http://stc.wiffbi.com/midi-implementation-chart/
+
 to be continued ...
 
 Git cheats : https://gist.github.com/hofmannsven/6814451  

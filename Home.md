@@ -19,6 +19,8 @@ http://stc.wiffbi.com/midi-implementation-chart/
 Midi notes chart :  
 ![midi-int-midi-note-no-chart](https://cloud.githubusercontent.com/assets/1283808/11655847/2e39e8ec-9db1-11e5-91c7-f9a636fa25e3.jpg)
 
++ **Midi Status Codes** : http://www.midimountain.com/midi/midi_status.htm
+
 Midi related stuff : http://www.tonalsoft.com/pub/pitch-bend/pitch.2005-08-31.17-00.aspx
 
 
